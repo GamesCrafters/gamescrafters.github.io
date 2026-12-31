@@ -16,11 +16,9 @@ We are an applied research group under the supervision of [Prof. Dan Garcia](htt
 <ul>
   <li>Schedule: <code>MWF 11:00AM to Noon</code></li>
   <li>Facilitator: <a href="https://people.eecs.berkeley.edu/~ddgarcia/"><code>Prof. Dan Garcia</code></a></li>
-  <li>Location: <a href="https://cdss.berkeley.edu/gateway"><code> B1016 Gateway</code></a></li>
+  <li>Location: <a href="https://cdss.berkeley.edu/gateway"><code>B1016 Gateway</code></a></li>
 </ul>
 </div>
-
-<--->
 
 ## **Linked Forms**
 
